@@ -1,16 +1,16 @@
 This field is used to display a field select type on crud modules.
 
-### Options
-You may use options as a play array of strings or an array of objects.
+#### Options
+You may use options as array of strings or an array of objects.
 
-##### Array of strings
+**Array of strings**
 ```javascript
 
 new CrudField('fieldName').options(['option_1', 'option_2'])
 
 ```
 
-#### Array of objects
+**Array of objects**
 ```javascript
 new CrudField('fieldName').options([
   {
