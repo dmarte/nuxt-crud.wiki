@@ -1,5 +1,3 @@
-# Date field type
-
 This field is used to display dates and input type dates.
 
 > ### Customize the format
