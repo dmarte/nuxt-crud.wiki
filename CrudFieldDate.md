@@ -8,9 +8,21 @@ This field is used to display dates and input type dates.
 ```javascript
 
 new CrudFieldDate('fieldName')
-// Set the format the date must be displayed
-.displayFormat('YYY-MM-DD')
-// Set the format the date must be stored (send to the server)
-.storeFormat('YYYY-MM-DD')
+    // Set the format the date must be displayed
+    .displayFormat('YYY-MM-DD')
+    // Set the format the date must be stored (send to the server)
+    .storeFormat('YYYY-MM-DD')
+    // Set the min date with specific date
+    .min('2021-09-01')
+    // Shortcuts for min date
+    .useTodayAsMinDate ()
+    .useTomorrowAsMinDate()
+    .useNextYearAsMinDate()
+    .useNextMonthAsMinDate()
+    // Shortcuts for max date
+    .useTodayAsMaxDate() 
+    .useTomorrowAsMaxDate()    
+    .useNextYearAsMaxDate()
+    .useNextMonthAsMaxDate()
 
 ```
