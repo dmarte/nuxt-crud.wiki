@@ -1,10 +1,14 @@
 This field is used to display dates and input type dates.
 
-> ### Customize the format
-> You can customize the format used to display the date and the format the date should be stored using two methods:
-> `displayFormat()` and `storeFormat()`
-> To know more about formats you can use the list of formats available for MomenJS:
-> [https://momentjs.com/docs/#/displaying/format/](https://momentjs.com/docs/#/displaying/format/)
+**Customize the format**
+
+You can customize the format used to display the date and the format the date should be stored using two methods:
+
+`displayFormat()` and `storeFormat()`
+To know more about formats you can use the list of formats available for MomenJS:
+
+[https://momentjs.com/docs/#/displaying/format/](https://momentjs.com/docs/#/displaying/format/)
+
 ```javascript
 
 new CrudFieldDate('fieldName')
