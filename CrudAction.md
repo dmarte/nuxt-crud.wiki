@@ -26,8 +26,28 @@ Show the update button for each row and detail page.
 ##### `CrudActionIndex()`
 Show the button to show the go to index on detail page.
 
-#### Set preset of default actions on each module
+#### Default actions
 ```javascript
 
-new CrudModule('customModule').withDefaultActions()
+new CrudModule('customModule')
+    // This st the Create, Update, Index and Detail actions
+    .withDefaultActions()
+```
+
+#### Confirmation
+You can create actions with confirmations as follow:
+```javascript
+new CrudAction('actionName')
+    // Enable confirmation before run this action
+    .withConfirmation()
+    // Set the confirmation title
+    .confirmationTextTitle('translation_key')
+    // Set the confirmation body message
+    .confirmationTextBody('translation_key')
+    // Set the confirmation text cancel button
+    .confirmationTextCancel('translation_key')
+    // Set the confirmation text submit 
+    .confirmationTextSubmit('translation_key')
+    // Style the action modal as destructive (red) style
+    .confirmationStyleDestructive()
 ```
