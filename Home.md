@@ -8,7 +8,7 @@ It is important to notice the module name is used to determine the API endpoints
 
 E.g. Module fields will try to get the api endpoint `{API_URL}/api/fields`.
 
-Also the name will define the module friendly url `{FRONT_URL}/c/fields`
+It is important to notice that the name of the module will define the url that will be used `{FRONT_URL}/{MODULE_PREFIX}/{MODULE_NAME}`
 
 To define a module you must create an instance of CrudModule class.
 
