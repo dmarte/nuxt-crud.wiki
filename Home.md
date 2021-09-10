@@ -1,5 +1,3 @@
-Welcome to the nuxt-crud wiki!
-
 Create a `crud.config.js` file within your project root to configure all your needed modules.
 
 ### Define your modules
@@ -8,9 +6,9 @@ CRUD MODULES are used to build the basic UI needed (index, forms, detail page).
 
 It is important to notice the module name is used to determine the API endpoints to make the requests.
 
-E.g. Module fields will try to get the api endpoint {API_URL}/api/fields.
+E.g. Module fields will try to get the api endpoint `{API_URL}/api/fields`.
 
-Also the name will define the module friendly url {FRONT_URL}/c/fields
+Also the name will define the module friendly url `{FRONT_URL}/c/fields`
 
 To define a module you must create an instance of CrudModule class.
 
