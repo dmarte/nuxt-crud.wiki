@@ -1,0 +1,5 @@
+```javascript
+
+new CrudFieldText('fieldName')
+
+```
