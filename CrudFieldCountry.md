@@ -7,7 +7,7 @@ new CrudFieldCountry('fieldName')
 ```
 
 #### Translations of countries
-An example of spanish tranlation.
+An example of spanish translation.
 ```json
 {
  "AF": "Afganistán",
