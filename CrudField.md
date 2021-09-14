@@ -27,6 +27,8 @@ new CrudFieldText('fieldName') // <- This could be any type of field
   // This give you the ability to show the field 
   // only when a given "fieldName" have the desired "value"
   .visibleWhen(fieldName, fieldValue)
+  .filterable()
+  .onlyOnFilter()
 
 
 ```
