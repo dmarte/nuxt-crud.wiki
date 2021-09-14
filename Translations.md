@@ -8,11 +8,18 @@
   "crud.actions.confirm": "Confirmar",
   "crud.actions.cancel": "Cancelar",
   "crud.actions.save": "Guardar",
+  "crud.actions.apply": "Aplicar",
   "crud.title.detail": "Detalle {resource}",
   "crud.title.confirm": "¿Desea ejecutar esta acción?",
   "crud.title.destroy": "¿Desea borrar {resource}?",
+  "crud.title.pagination": "Sin resultado.|1 registro.|Resultados {from} a {to} de {total} registros.",
+  "crud.title.per_page": "Resultados por página",
+  "crud.title.filter": "Filtro de resultados",
   "crud.message.quick_search": "Busqueda rápida",
-  "crud.message.update": "Se ha guardado exitosamente la información de {resource}.",
+  "crud.message.clean_filters": "Borrar filtros",
+  "crud.message.destroy": "{resource} eliminado.",
+  "crud.message.update": "{resource} actualizado.",
+  "crud.message.create": "{resource} creado.",
 }
 ```
 
