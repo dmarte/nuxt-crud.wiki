@@ -35,6 +35,22 @@ Fields represent the input schema that define how the data abstracted and displa
 
 ## Available methods
 
+### `resourceWrapper(<String> path) : CrudModule`
+When your response for detail page is wrapped with some common data you don't want to use it on your fields you can use the `resourceWrapper` method to indicate that all fields in detail and form mode will be taken from there.
+
+```javascript
+// Imagine your response is wrapped within "data" property.
+{
+ "data" : { name: "Jon Doe" }
+}
+
+// But you want to use  your field in this form.
+new CrudFieldText('name')
+
+// You need to set up your  module to wrap your data
+new CrudModule('my_module').resourceWrapper('data')
+```
+
 ### `dispatchBeforeCreate(vuexActionPath)`
 Dispatch a a given vuex action before the module create a new resource.
 
