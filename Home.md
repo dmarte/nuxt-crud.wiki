@@ -31,7 +31,40 @@ To define a module you must create an instance of CrudModule class.
 > Add fields to your modules
 Fields represent the input schema that define how the data abstracted and displayed within the different UI views (index, forms and detail pages).
 
+
 **Don't forgot to import your needed classes.**
+
+## Listen field changes
+
+To listen for field changes you can listen the root change with the following structure:
+
+```javascript
+// In your component
+export default {
+  mounted() {
+    // NOTE: fieldName should be the name of the field you want to listen
+    this.$root.$on('change.fieldName', (field) => {
+       // do your magic here
+    })
+  }
+}
+```
+> #### IMPORTANT
+> The listener will give you a `field` object which is a representation of the field data that change.
+
+**Base Field Structure**
+|Field|Type|Description|
+|---|---|---|
+|name|string|The name of the field.
+|is|string|The component that is used to be rendered.
+|params|object|Custom parameters set on field definition.
+|label|string|The translation label for the field.
+|response|CrudResponse|The `CrudResponse` object used to handle the server response.
+|disabled|boolean|Flag to know if the field should be disabled.
+|hint|string|Visual help.
+|value|any|The current value used by the field.
+|items?|array\|undefined|Items used by fields with options (Selectors)
+|placeholder?|string\|undefined|Placeholder used by text fields.
 
 ## Available methods
 
